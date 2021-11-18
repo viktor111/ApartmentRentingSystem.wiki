@@ -11,4 +11,4 @@ This is the current design of the domain objects.
 ### Landlords
 
 * [Landlord](https://github.com/viktor111/ApartmentRentingSystem/blob/master/src/ApartmentRentingSystem.Domain/Models/Landlords/Landlord.cs)  - Entity, AggregateRoot
-* [PhoneNumber](https://github.com/viktor111/ApartmentRentingSystem/blob/master/src/ApartmentRentingSystem.Domain/Models/Landlords/PhoneNumber.cs)
+* [PhoneNumber](https://github.com/viktor111/ApartmentRentingSystem/blob/master/src/ApartmentRentingSystem.Domain/Models/Landlords/PhoneNumber.cs) - ValueObject
